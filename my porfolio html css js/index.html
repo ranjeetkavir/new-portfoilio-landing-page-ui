@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+</head>
+
+<body>
+
+
+    
+
+
+    <div id="slider">
+
+
+        <header>
+        <div id="menu-btn" class="menu-btn">&#9776</div>
+        <nav>
+            <button>K</button>
+            <ul>
+                <li><a href="#" class="active">HOME</a></li>
+                <li><a href="#">Downloads</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact-us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+        <div class="slides">
+            <img src="1.png" alt="">
+            <img src="2.png" alt="">
+            <img src="3.png" alt="">
+            <img src="4.png" alt="">
+            <img src="5.png" alt="">
+
+
+        </div>
+        <!-- Dots container -->
+        <div class="dots-container" id="dots"></div>
+        <div class="buttons">
+            <button id="prev" onclick="prevSlide()">prev</button>
+            <button id="next" onclick="nextSlide()">next</button>
+        </div>
+
+    </div>
+
+   <!-- hero-section -->
+<div id="main-hero">
+  <div id="left-side">
+    <h1><span>Hi, I'm</span> Kavir</h1>
+    <h3>Professional Web Developer & AI Prompt Engineer</h3>
+    <p>
+      I build modern websites and create AI-driven solutions using smart technologies.
+    </p>
+    <button>Download CV</button>
+  </div>
+
+  <div id="right-side">
+    <div class="avatar-glass">
+      <img src="avtar1.png" alt="Kavir Avatar" />
+    </div>
+  </div>
+</div>
+<!-- hero-section-end -->
+
+
+<div id="skills">
+  <h1>My Skills</h1>
+  <div class="skills-container">
+    <div class="circle-skill" data-percent="90">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>HTML</h2>
+        <span>90%</span>
+      </div>
+    </div>
+
+    <div class="circle-skill" data-percent="80">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>CSS</h2>
+        <span>80%</span>
+      </div>
+    </div>
+
+    <div class="circle-skill" data-percent="70">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>JavaScript</h2>
+        <span>70%</span>
+      </div>
+    </div>
+
+    <div class="circle-skill" data-percent="65">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>React</h2>
+        <span>65%</span>
+      </div>
+    </div>
+
+    <div class="circle-skill" data-percent="60">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>PHP</h2>
+        <span>60%</span>
+      </div>
+    </div>
+
+    <div class="circle-skill" data-percent="75">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>Photoshop</h2>
+        <span>75%</span>
+      </div>
+    </div>
+
+    <div class="circle-skill" data-percent="50">
+      <svg>
+        <circle cx="60" cy="60" r="50"></circle>
+        <circle cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="skill-label">
+        <h2>MongoDB</h2>
+        <span>50%</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer id="footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h2>About Me</h2>
+      <p>I'm a passionate web developer who loves building modern websites using HTML, CSS, JavaScript, and React.</p>
+    </div>
+
+    <div class="footer-section links">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section social">
+      <h2>Follow Me</h2>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Ranjeet Kavir. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

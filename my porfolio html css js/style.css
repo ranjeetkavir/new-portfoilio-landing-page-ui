@@ -1,0 +1,406 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    /* background-color: darksalmon; */
+}
+
+nav{
+    height: 100px;
+    width: 100%;
+    background-color:#3333332f;
+     display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    z-index: 10;
+    backdrop-filter: blur(5px);
+    opacity: 90%;
+}
+nav ul {
+     display: flex;
+    align-items: center;
+    
+    gap: 20px;
+
+}
+nav ul li {
+      list-style: none;
+      margin-right: 20px;
+     
+  
+} 
+nav ul li a {
+    text-decoration: none;
+    padding: 10px 15px;
+   color: black;
+   transition: all 0.3s ease;
+   font-weight: 800;
+   text-transform: capitalize;
+   border-bottom:  2px solid transparent;
+    
+}
+nav a:hover {
+   
+    border-bottom:  2px solid black;
+   
+    
+}
+nav ul li a.active{
+    color: yellow;
+    border-bottom: 2px solid yellow;
+}
+nav button{
+    background-color: transparent;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.menu-btn{
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: #333;
+    padding: 10px;
+}
+button{
+    padding: 5px 22px;
+    border: none;
+    background: #333;
+    color: white;
+}
+
+/* resposive navbar */
+@media (max-width: 375px) {
+    nav{
+        background-color: lightblue;
+        display: none;
+        flex-direction: column;
+        height: 400px;
+        width: 100%;
+    }
+    .menu-btn{
+        display: block;
+    }
+    nav ul{
+        flex-direction: column;
+    }
+    nav li{
+        margin: 10px 0;
+    }
+    nav.show{
+        display: flex;
+    }
+}
+
+/* slider */
+
+#slider{
+   width: 100%;
+  overflow: hidden;
+}
+.slides{
+  display: flex;
+  transition: transform 0.3s ease-in-out;
+    
+}
+.slides img {
+  min-width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+ #prev,#next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    padding: 10px 22px;
+    font-size: 18px;
+    cursor: pointer;
+}
+#prev{
+    left: 10px;
+    border-radius: 5px;
+}
+#next{
+    right: 10px;
+    border-radius: 5px;
+}
+#prev:hover{
+    background-color: black;
+    color: white;
+}
+#next:hover{
+    background-color: black;
+    color: white;
+}
+
+.dots-container {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 5px;
+  border-radius: 50%;
+  background-color: #bbb;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #333;
+}
+
+/* Hero Section */
+#main-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#left-side {
+  flex: 1 1 450px;
+  max-width: 600px;
+}
+
+#left-side h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+#left-side h1 span {
+  color: #00bcd4;
+  font-weight: 400;
+}
+
+#left-side h3 {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+#left-side p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #bbb;
+}
+
+#left-side button {
+  background-color: #00bcd4;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#left-side button:hover {
+  background-color: #0194a3;
+}
+
+#right-side {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatar-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 50%;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0, 188, 212, 0.3);
+  transition: transform 0.4s ease;
+}
+
+.avatar-glass:hover {
+  transform: scale(1.05);
+}
+
+.avatar-glass img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+
+#skills {
+  text-align: center;
+  padding: 40px 20px;
+  font-family: sans-serif;
+  background: #f2f2f2;
+}
+
+#skills h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.circle-skill {
+  width: 130px;
+  height: 130px;
+  position: relative;
+}
+
+.circle-skill svg {
+  width: 130px;
+  height: 130px;
+  transform: rotate(-90deg);
+}
+
+circle {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s ease;
+}
+
+circle:first-child {
+  stroke: #eee;
+}
+
+circle:last-child {
+  stroke: #00bcd4;
+  stroke-dasharray: 314;
+  stroke-dashoffset: 314; /* By default hidden */
+}
+
+/* 🟢 Animate on Hover */
+.circle-skill:hover circle:last-child {
+  stroke-dashoffset: calc(314 - (314 * var(--percent)) / 100);
+}
+
+.skill-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.skill-label h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.skill-label span {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #00bcd4;
+}
+
+
+
+#footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 20px 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #00bcd4;
+}
+
+.footer-section p,
+.footer-section ul {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+.social-icons a {
+  color: #00bcd4;
+  font-size: 1.2rem;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  margin-top: 30px;
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+}
